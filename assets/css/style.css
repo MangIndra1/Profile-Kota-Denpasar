@@ -1,0 +1,189 @@
+:root {
+    --primary-color: #FFD32C;
+    --secondary-color: #E0BC00;
+    --tertiary-color: #2d3e50;
+    --text-color: #333;
+    --background-color: #f4f4f4;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+
+    background-color: var(--background-color);
+
+    margin: 0;
+    padding: 0;
+}
+
+h2, h3 {
+    color: var(--secondary-color);
+}
+
+footer {
+    padding: 20px;
+    color: var(--background-color);
+    background-color: var(--tertiary-color);
+    text-align: center;
+    font-weight: bold;
+}
+
+nav a {
+    font-size: 18px;
+
+    font-weight: 500;
+    text-decoration: none;
+   
+    color: var(--background-color);
+}
+
+nav a:hover {
+    font-weight: bold;
+}
+
+.profile header {
+
+    text-align: center;
+}
+
+.featured-image {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.profile img {
+    width: 200px;
+}
+
+.card {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+
+    padding: 20px;
+}
+
+#jumbotron {
+    font-size: 20px;
+    padding: 100px 20px;
+
+    /* saya tidak hapus ini jaga2 kalo js nya ndak gagal muat */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url('../image/hero1.jpg');
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    text-align: center;
+    color: var(--background-color);
+
+    opacity: 1;
+    transition: opacity 1s ease-in-out;
+}
+
+nav ul {
+    padding-inline: 4rem;
+    display: flex;
+
+    gap: 2rem;
+}
+
+nav li {
+    list-style-type: none;
+}
+
+nav {
+    background-color: var(--primary-color);
+    padding: 5px;
+
+    position: sticky;
+    top: 0;
+}
+
+main {
+    padding: 20px;
+
+    display: flex;
+    gap: 1.5rem;
+}
+
+#content {
+    flex: 5;
+
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem 2rem;
+}
+
+aside {
+    flex: 1;
+}
+
+header {
+    display: inline;
+}
+
+.info-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+  
+.info-table th {
+    text-align: left;
+    padding: 8px 16px 8px 0;
+    font-weight: bold;
+    vertical-align: top;
+    white-space: nowrap;
+}
+  
+.info-table td {
+    text-align: left;
+    padding: 8px 0;
+    vertical-align: top;
+}
+
+.social-media {
+    inset-block: 0;
+    inset-inline-end: 0;
+}
+
+.social-media ul {
+    padding: 0;
+    list-style-type: none;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 1rem;
+}
+
+.social-media a {
+    text-decoration: none;
+    color: var(--background-color);
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+@media screen and (max-width: 1200px) {
+    main {
+        flex-flow: column nowrap;
+    }
+
+    main aside {
+        align-self: center;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    nav ul {
+        justify-content: center;
+    }
+    main aside {
+        align-self: stretch;
+    }
+}
